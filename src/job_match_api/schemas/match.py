@@ -5,8 +5,8 @@ from pydantic import BaseModel, ConfigDict, Field
 class MatchRequest(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
 
-    cv_texto: str = Field(min_length=20)
-    oferta_texto: str = Field(min_length=20)
+    cv_texto: str = Field(min_length=20, max_length=15000)
+    oferta_texto: str = Field(min_length=20, max_length=15000)
 
 
 class MatchResult(BaseModel):
