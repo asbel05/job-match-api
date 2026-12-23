@@ -17,7 +17,7 @@ PRECIOS_POR_1M = {
     "openai/gpt-oss-20b": {"input": 0.17, "output": 0.36},
 }
 
-_encoding = tiktoken.get_encoding("cl100k_base")
+_encoding = tiktoken.get_encoding("o200k_harmony")
 _client = AsyncGroq(
     api_key=settings.groq_api_key,
     timeout=20.0,
